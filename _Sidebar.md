@@ -4,8 +4,8 @@
 
 * [[Overview]]
 * [[Prerequisites]]
-* [Latest Release](https://github.com/opendxl/opendxl-tie-client-python/releases/latest)
-* [SDK Documentation](https://opendxl.github.io/opendxl-tie-client-python/pydoc)
+* [Latest Release](https://github.com/opendxl/opendxl-epo-service-python/releases/latest)
+* [SDK Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
 * [[FAQ]]
 
 **SDK Modules**
