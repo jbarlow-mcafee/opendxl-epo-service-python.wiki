@@ -30,6 +30,7 @@ with DxlClient(config) as client:
         print res.payload.decode(encoding='utf-8')
     else:
         print "Error: {0} ({1}) ".format(res.error_message, str(res.error_code))
+```
 
 After connecting to the DXL fabric, a `request message` is created with a topic that targets the ePO DXL service with a unique identifier that is associated with the ePO server to invoke the remote command on.
 
