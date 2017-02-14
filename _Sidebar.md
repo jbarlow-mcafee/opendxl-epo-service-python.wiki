@@ -20,11 +20,3 @@
   * Service Invocations
     * [[Basic Get Reputation Example]]
     * [[Basic Set Reputation Example]]
-    * [[Basic First References Example]]
-  * Events
-    * [[Basic Reputation Change Callback Example]]
-    * [[Basic Detection Callback Example]]
-    * [[Basic First Instance Callback Example]]
-* Advanced
-  * Service Invocations
-    * [[Advanced Get Reputation Example]]
