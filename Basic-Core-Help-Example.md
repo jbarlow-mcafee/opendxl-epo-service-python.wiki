@@ -1,4 +1,4 @@
-This sample invokes and displays the results of the “core help” remote command via the ePO DXL service. The “core help” command lists the remote commands that are exposed by the particular ePO server.
+This sample invokes and displays the results of the “core help” remote command via the ePO DXL service. The “core help” command lists the remote commands that are exposed by the specified ePO server.
 
 The majority of the sample code is shown below:
 
