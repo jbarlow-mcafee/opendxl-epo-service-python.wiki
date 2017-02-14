@@ -17,6 +17,5 @@
 **Examples**
 
 * Basic
-  * Service Invocations
-    * [[Basic Get Reputation Example]]
-    * [[Basic Set Reputation Example]]
+  * [[Basic Core Help Example]]
+  * [[Basic System Find Example]]
