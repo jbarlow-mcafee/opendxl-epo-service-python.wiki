@@ -8,11 +8,11 @@
 * [SDK Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
 * [[FAQ]]
 
-**SDK Modules**
+**Installation and Configuration**
   
-  * [Client](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.client.html)
-    * [Callbacks](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.callbacks.html)
-    * [Constants](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.constants.html)
+  * [Service Installation](https://opendxl.github.io/opendxl-epo-service/opendxl-epo-service-python/dist/doc/installation.html)
+  * [Service Configuration](https://opendxl.github.io/opendxl-epo-service/opendxl-epo-service-python/dist/doc/configuration.html)
+  * [Running Service](https://opendxl.github.io/opendxl-epo-service/opendxl-epo-service-python/dist/doc/running.html)
 
 **Examples**
 
