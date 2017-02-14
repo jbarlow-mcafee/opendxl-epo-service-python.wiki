@@ -64,6 +64,6 @@ group.
 ...
 ```
 
-Each remote command exposed by the particular ePO server is listed along with its associated arguments.
+Each remote command exposed by the particular ePO server is listed along with its associated parameters.
 
 
