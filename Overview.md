@@ -2,7 +2,7 @@ The McAfee ePolicy Orchestrator (ePO) DXL Python service exposes access to ePOâ€
 
 The purpose of this service is to allow users to invoke ePO remote commands via the DXL fabric.
 
-[[https://github.com/opendxl/opendxl-epo-service-python/blob/master/doc/sdk/eposervice.png]
+[[https://github.com/opendxl/opendxl-epo-service-python/blob/master/doc/sdk/eposervice.png]]
 
 As shown in the figure above, a single ePO DXL service can be configured to provide access to the remote commands exposed by one or more ePO servers.
 
