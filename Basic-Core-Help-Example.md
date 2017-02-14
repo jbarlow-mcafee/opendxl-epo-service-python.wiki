@@ -36,7 +36,7 @@ with DxlClient(config) as client:
 
 After connecting to the DXL fabric, a _request message_ is created with a topic that targets the ePO DXL service including a unique identifier that is associated with the ePO server to invoke the remote command on.
 
-The next step is to set the _payload_ of the request message. The contents of the payload include the remote command to invoke, the output style for the ePO server response (json, xml, verbose, or terse), and any parameters for the command. In this particular case the ``core.help`` command is being invoked with an output style of ``verbose``. This particular command requires no parameters so an empty dictionary (``dict``) is specified.
+The next step is to set the _payload_ of the request message. The contents of the payload include the remote command to invoke, the output style for the ePO server response (json, xml, verbose, or terse), and any parameters for the command. In this particular case the ``core.help`` command is being invoked with an output style of ``verbose``. This particular command requires no parameters, so an empty dictionary (``dict``) is specified.
 
 The final step is to perform a _synchronous_ request via the DXL fabric. If the _response message_ is not an error its contents are displayed.
 
