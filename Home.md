@@ -1,5 +1,6 @@
 # McAfee ePolicy Orchestrator (ePO) DXL Python Service
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+See the navigation bar on the right for an overview of the McAfee ePolicy Orchestrator (ePO) Python service and examples.
 
 ## Overview
 
