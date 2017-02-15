@@ -56,4 +56,4 @@
 >
 > * The ePO DXL service is not running.
 > * The ``uniqueId`` specified in the request (last portion of the request topic) does not match the unique identifier
-> associated in the service configuration
+> defined in the service configuration file.
