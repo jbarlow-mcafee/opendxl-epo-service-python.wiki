@@ -5,7 +5,7 @@
 * [[Overview]]
 * [[Prerequisites]]
 * [Latest Release](https://github.com/opendxl/opendxl-epo-service-python/releases/latest)
-* [Distribution Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
+* [Release Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
 * [[FAQ]]
 
 **Installation and Configuration**
