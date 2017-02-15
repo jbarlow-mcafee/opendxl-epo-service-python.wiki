@@ -40,3 +40,11 @@
 > The following page provides information about validating the ePO server's certificate:
 >
 > [https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html](https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html)
+
+**Q:** <a name="caerror">I receive an error similar to the following, "`Error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:590) (0)`", when attempting to invoke an ePO command via DXL</a>
+
+>**A:** This occurs when the CA bundle as specified in the service configuration file does not contain the certificate for the CA that signed the ePO server's certificate.
+>
+> The following page provides information about validating the ePO server's certificate:
+>
+> [https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html](https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html)
