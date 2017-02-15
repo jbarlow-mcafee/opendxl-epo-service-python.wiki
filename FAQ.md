@@ -4,6 +4,7 @@
 * [I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to invoke an ePO command via DXL](#waittimeoutexception)
 * [I receive an error similar to the following, "`Error: hostname '192.168.130.130' doesn't match 'epotestserver' (0)`", when attempting to invoke an ePO command via DXL](#hostnamemismatch)
 * [I receive an error similar to the following, "`Error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:590) (0)`", when attempting to invoke an ePO command via DXL](#caerror)
+* [I receive an error similar to the following, "`Error: unable to locate service for request (-2147483647)`", when attempting to invoke an ePO command via DXL](#noservice)
 
 # General
 
@@ -48,3 +49,11 @@
 > The following page provides information about validating the ePO server's certificate:
 >
 > [https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html](https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html)
+
+**Q:** <a name="noservice">I receive an error similar to the following, "`Error: unable to locate service for request (-2147483647)`", when attempting to invoke an ePO command via DX</a>
+
+>**A:** There are a couple common reasons why this error occurs:
+>
+> 1.) The ePO DXL service is not running.
+> 2.) The ``uniqueId`` specified in the request (last portion of the request topic) does not match the unique identifier
+> associated in the service configuration
