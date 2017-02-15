@@ -1,6 +1,6 @@
 # McAfee ePolicy Orchestrator (ePO) DXL Python Service
 
-See the navigation bar on the right for an overview of the McAfee ePolicy Orchestrator (ePO) Python service and examples.
+See the navigation bar on the right for an overview of the McAfee ePolicy Orchestrator (ePO) Python service, installation and configuration information, and examples.
 
 ## Overview
 
