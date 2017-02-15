@@ -12,6 +12,7 @@
   
   * [Service Installation](https://opendxl.github.io/opendxl-epo-service-python/pydoc/installation.html)
   * [Service Configuration](https://opendxl.github.io/opendxl-epo-service-python/pydoc/configuration.html)
+    * [ePO Certificate Verification](https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html)
   * [Running Service](https://opendxl.github.io/opendxl-epo-service-python/pydoc/running.html)
 
 **Examples**
