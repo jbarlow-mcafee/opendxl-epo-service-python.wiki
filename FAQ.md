@@ -50,7 +50,7 @@
 >
 > [https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html](https://opendxl.github.io/opendxl-epo-service-python/pydoc/epocertverification.html)
 
-**Q:** <a name="noservice">I receive an error similar to the following, "`Error: unable to locate service for request (-2147483647)`", when attempting to invoke an ePO command via DX</a>
+**Q:** <a name="noservice">I receive an error similar to the following, "`Error: unable to locate service for request (-2147483647)`", when attempting to invoke an ePO command via DXL</a>
 
 >**A:** There are a couple common reasons why this error occurs:
 >
