@@ -54,6 +54,6 @@
 
 >**A:** There are a couple common reasons why this error occurs:
 >
-> 1.) The ePO DXL service is not running.
-> 2.) The ``uniqueId`` specified in the request (last portion of the request topic) does not match the unique identifier
+> * The ePO DXL service is not running.
+> * The ``uniqueId`` specified in the request (last portion of the request topic) does not match the unique identifier
 > associated in the service configuration
