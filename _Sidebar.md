@@ -10,9 +10,9 @@
 
 **Installation and Configuration**
   
-  * [Service Installation](https://opendxl.github.io/opendxl-epo-service/pydoc/installation.html)
-  * [Service Configuration](https://opendxl.github.io/opendxl-epo-service/pydoc/configuration.html)
-  * [Running Service](https://opendxl.github.io/opendxl-epo-service/pydoc/running.html)
+  * [Service Installation](https://opendxl.github.io/opendxl-epo-service-python/pydoc/installation.html)
+  * [Service Configuration](https://opendxl.github.io/opendxl-epo-service-python/pydoc/configuration.html)
+  * [Running Service](https://opendxl.github.io/opendxl-epo-service-python/pydoc/running.html)
 
 **Examples**
 
