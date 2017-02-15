@@ -56,5 +56,5 @@
 >
 > * The ePO DXL service is not running.
 > * The ``uniqueId`` specified in the request (last portion of the request topic) does not match the unique identifier
-> defined in the service configuration file.
-> (See [Service Configuration File](https://opendxl.github.io/opendxl-epo-service-python/pydoc/configuration.html))
+> defined in the service configuration file
+> (See [Service Configuration File](https://opendxl.github.io/opendxl-epo-service-python/pydoc/configuration.html)).
