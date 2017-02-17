@@ -9,7 +9,7 @@
 
 **Documentation**
 
-  * [Release Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
+  * [Release Documentation (install, configuration, etc.)](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
 
 **Examples**
 
