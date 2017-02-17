@@ -10,7 +10,7 @@
 **Documentation**
 
   * [Release Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc)
-    * Install, configuration, etc.
+    * Steps to install, configure, and run the service.
 
 **Examples**
 
