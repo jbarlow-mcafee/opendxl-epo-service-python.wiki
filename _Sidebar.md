@@ -10,10 +10,9 @@
 **Documentation**
 
   * [Release Documentation](https://opendxl.github.io/opendxl-epo-service-python/pydoc) 
-    (Steps to install, configure, and run the service)
-
+   * (Steps to install, configure, and run the service)
   * [Docker Support](https://opendxl.github.io/opendxl-epo-service-python/pydoc/docker.html)
-    (Steps to run the service in a Docker container)
+   * (Steps to run the service in a Docker container)
 
 **Examples**
 
